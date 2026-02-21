@@ -131,3 +131,23 @@ ComfyUI-Batched-Meta/
 - The JSON file is cached in memory after the first load for performance. Restart ComfyUI or change the selected file to reload.
 - The node prints the current entry index and filename to the console on each execution for progress tracking.
 - Entry selection wraps around, so a seed of 5 with a 5-entry file will loop back to the first entry.
+
+## Citation
+
+### Academic Citation
+
+If you use this codebase in your research or project, please cite:
+
+```bibtex
+@software{comfyui_batched_meta,
+  title = {ComfyUI-Batched-Meta: Batch-processing utility nodes for ComfyUI},
+  author = {Drift Johnson},
+  year = {2025},
+  url = {https://github.com/MushroomFleet/ComfyUI-Batched-Meta},
+  version = {1.0.0}
+}
+```
+
+### Donate:
+
+[![Ko-Fi](https://cdn.ko-fi.com/cdn/kofi3.png?v=3)](https://ko-fi.com/driftjohnson)
