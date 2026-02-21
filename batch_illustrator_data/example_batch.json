@@ -1,0 +1,32 @@
+[
+    {
+        "filename": "chapter_01_cover",
+        "prompt": "A lone traveller stands at the edge of a vast misty forest, dramatic lighting, painterly style",
+        "width": 768,
+        "height": 1024
+    },
+    {
+        "filename": "chapter_02_village",
+        "prompt": "A medieval village at dusk, warm lantern light spilling from windows, cobblestone streets",
+        "width": 1024,
+        "height": 768
+    },
+    {
+        "filename": "chapter_03_dungeon",
+        "prompt": "Ancient stone dungeon corridor, torchlight flickering on carved runes, mysterious doorway ahead",
+        "width": 768,
+        "height": 1024
+    },
+    {
+        "filename": "chapter_04_battle",
+        "prompt": "Epic fantasy battle scene at sunrise, armies clashing on a hillside, banners in the wind",
+        "width": 1024,
+        "height": 576
+    },
+    {
+        "filename": "chapter_05_throne",
+        "prompt": "Ornate throne room with stained glass windows, golden light streaming through, empty throne",
+        "width": 896,
+        "height": 1152
+    }
+]

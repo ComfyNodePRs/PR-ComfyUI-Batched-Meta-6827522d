@@ -1,0 +1,2 @@
+# ComfyUI-Batched-Meta
+# No additional dependencies required - uses Python standard library only.
