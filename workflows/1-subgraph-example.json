@@ -1,0 +1,953 @@
+{
+  "id": "2adb4a37-8cf8-4dce-95a0-addd0af0b2cd",
+  "revision": 0,
+  "last_node_id": 12,
+  "last_link_id": 20,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "DJZ_batch_illustrator",
+      "pos": [
+        1495.582286719987,
+        489.40247075777336
+      ],
+      "size": [
+        270,
+        166
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "filename",
+          "type": "STRING",
+          "links": [
+            13
+          ]
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "links": [
+            12
+          ]
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            10
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            11
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "DJZ_batch_illustrator"
+      },
+      "widgets_values": [
+        "example_batch.json",
+        0,
+        "fixed"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "easy showAnything",
+      "pos": [
+        2283.4270610602816,
+        408.83663343890527
+      ],
+      "size": [
+        407.4438815065969,
+        212.16191751929784
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "anything",
+          "shape": 7,
+          "type": "*",
+          "link": 18
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "76b5896f089d5b4f7619559cf5f7fc0560e3dc40",
+        "Node name for S&R": "easy showAnything"
+      },
+      "widgets_values": [
+        "A lone traveller stands at the edge of a vast misty forest, dramatic lighting, painterly style"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "EmptyLatentImage",
+      "pos": [
+        2289.0725965208594,
+        671.8565522856741
+      ],
+      "size": [
+        270,
+        106
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 16
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 17
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.6.0",
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        512,
+        512,
+        1
+      ]
+    },
+    {
+      "id": 11,
+      "type": "SaveImage",
+      "pos": [
+        2291.2930575751816,
+        830.9784464051997
+      ],
+      "size": [
+        270,
+        270
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 20
+        },
+        {
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": 19
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.6.0",
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "ComfyUI"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "4303f13e-86a7-4e88-8719-73c0e2c641ef",
+      "pos": [
+        1866.7919333241416,
+        529.8236161307954
+      ],
+      "size": [
+        288.65996514899916,
+        118
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "width",
+          "name": "anything",
+          "shape": 7,
+          "type": "*",
+          "link": 10
+        },
+        {
+          "label": "height",
+          "name": "anything_1",
+          "shape": 7,
+          "type": "*",
+          "link": 11
+        },
+        {
+          "label": "prompt",
+          "name": "anything_2",
+          "shape": 7,
+          "type": "*",
+          "link": 12
+        },
+        {
+          "label": "filename",
+          "name": "anything_3",
+          "shape": 7,
+          "type": "*",
+          "link": 13
+        }
+      ],
+      "outputs": [
+        {
+          "label": "prompt",
+          "name": "output",
+          "type": "*",
+          "links": [
+            18
+          ]
+        },
+        {
+          "label": "width",
+          "name": "output_1",
+          "type": "*",
+          "links": [
+            16
+          ]
+        },
+        {
+          "label": "height",
+          "name": "output_2",
+          "type": "*",
+          "links": [
+            17
+          ]
+        },
+        {
+          "label": "save-path",
+          "name": "output_3",
+          "type": "*",
+          "links": [
+            19
+          ]
+        }
+      ],
+      "title": "Batch-Illustrator",
+      "properties": {
+        "proxyWidgets": [
+          [
+            "-1",
+            "project_name"
+          ]
+        ],
+        "cnr_id": "comfy-core",
+        "ver": "0.6.0"
+      },
+      "widgets_values": [
+        "CHANGE-ME"
+      ]
+    },
+    {
+      "id": 12,
+      "type": "LoadImage",
+      "pos": [
+        1871.7732434471864,
+        699.8785044902014
+      ],
+      "size": [
+        282.798828125,
+        314
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            20
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.6.0",
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "0_thefool.png",
+        "image"
+      ]
+    }
+  ],
+  "links": [
+    [
+      10,
+      1,
+      2,
+      9,
+      0,
+      "INT"
+    ],
+    [
+      11,
+      1,
+      3,
+      9,
+      1,
+      "INT"
+    ],
+    [
+      12,
+      1,
+      1,
+      9,
+      2,
+      "STRING"
+    ],
+    [
+      13,
+      1,
+      0,
+      9,
+      3,
+      "STRING"
+    ],
+    [
+      16,
+      9,
+      1,
+      8,
+      0,
+      "INT"
+    ],
+    [
+      17,
+      9,
+      2,
+      8,
+      1,
+      "INT"
+    ],
+    [
+      18,
+      9,
+      0,
+      10,
+      0,
+      "*"
+    ],
+    [
+      19,
+      9,
+      3,
+      11,
+      1,
+      "STRING"
+    ],
+    [
+      20,
+      12,
+      0,
+      11,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "4303f13e-86a7-4e88-8719-73c0e2c641ef",
+        "version": 1,
+        "state": {
+          "lastGroupId": 0,
+          "lastNodeId": 8,
+          "lastLinkId": 14,
+          "lastRerouteId": 0
+        },
+        "revision": 0,
+        "config": {},
+        "name": "Batch-Illustrator",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            1778.276527148476,
+            757.1393012386627,
+            120,
+            140
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            2659.55497859946,
+            732.2048207716291,
+            120,
+            120
+          ]
+        },
+        "inputs": [
+          {
+            "id": "7ccb669f-0003-444a-8011-9ec85a24efce",
+            "name": "anything",
+            "type": "*",
+            "linkIds": [
+              4
+            ],
+            "localized_name": "anything",
+            "label": "width",
+            "shape": 7,
+            "pos": [
+              1878.276527148476,
+              777.1393012386627
+            ]
+          },
+          {
+            "id": "8b945343-0402-4382-8192-53dda3322a60",
+            "name": "anything_1",
+            "type": "*",
+            "linkIds": [
+              5
+            ],
+            "localized_name": "anything_1",
+            "label": "height",
+            "shape": 7,
+            "pos": [
+              1878.276527148476,
+              797.1393012386627
+            ]
+          },
+          {
+            "id": "34f2d20e-cba8-47bd-8782-3557315cce53",
+            "name": "anything_2",
+            "type": "*",
+            "linkIds": [
+              3
+            ],
+            "localized_name": "anything_2",
+            "label": "prompt",
+            "shape": 7,
+            "pos": [
+              1878.276527148476,
+              817.1393012386627
+            ]
+          },
+          {
+            "id": "fd20fda3-6772-4509-88ad-97d65cd1ed33",
+            "name": "anything_3",
+            "type": "*",
+            "linkIds": [
+              6
+            ],
+            "localized_name": "anything_3",
+            "label": "filename",
+            "shape": 7,
+            "pos": [
+              1878.276527148476,
+              837.1393012386627
+            ]
+          },
+          {
+            "id": "3302fd98-5aea-4be3-b654-f3973c5ba01f",
+            "name": "project_name",
+            "type": "STRING",
+            "linkIds": [
+              10
+            ],
+            "pos": [
+              1878.276527148476,
+              857.1393012386627
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "a6c72eec-dc00-4d78-bda3-d41129f79e7d",
+            "name": "output",
+            "type": "*",
+            "linkIds": [
+              11
+            ],
+            "localized_name": "output",
+            "label": "prompt",
+            "pos": [
+              2679.55497859946,
+              752.2048207716291
+            ]
+          },
+          {
+            "id": "6b9af6d8-7414-44f7-b3fd-bdbed820759f",
+            "name": "output_1",
+            "type": "*",
+            "linkIds": [
+              12
+            ],
+            "localized_name": "output_1",
+            "label": "width",
+            "pos": [
+              2679.55497859946,
+              772.2048207716291
+            ]
+          },
+          {
+            "id": "b6508dc2-e8f5-4bd8-a173-8218bcabb288",
+            "name": "output_2",
+            "type": "*",
+            "linkIds": [
+              13
+            ],
+            "label": "height",
+            "pos": [
+              2679.55497859946,
+              792.2048207716291
+            ]
+          },
+          {
+            "id": "ee3cd78a-b8a6-4102-a29b-ea601fde78ed",
+            "name": "output_3",
+            "type": "*",
+            "linkIds": [
+              14
+            ],
+            "label": "save-path",
+            "pos": [
+              2679.55497859946,
+              812.2048207716291
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 6,
+            "type": "easy showAnything",
+            "pos": [
+              1958.276527148476,
+              511.6147110291573
+            ],
+            "size": [
+              663.9830702419922,
+              187.52620491138714
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 4,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "anything",
+                "name": "anything",
+                "shape": 7,
+                "type": "*",
+                "link": 3
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "output",
+                "name": "output",
+                "type": "*",
+                "links": [
+                  11
+                ]
+              }
+            ],
+            "title": "prompt",
+            "properties": {
+              "cnr_id": "comfyui-easy-use",
+              "ver": "76b5896f089d5b4f7619559cf5f7fc0560e3dc40",
+              "Node name for S&R": "easy showAnything"
+            },
+            "widgets_values": [
+              "A lone traveller stands at the edge of a vast misty forest, dramatic lighting, painterly style"
+            ]
+          },
+          {
+            "id": 5,
+            "type": "easy showAnything",
+            "pos": [
+              1984.8690969910083,
+              761.2150783846482
+            ],
+            "size": [
+              210,
+              88
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 3,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "anything",
+                "name": "anything",
+                "shape": 7,
+                "type": "*",
+                "link": 4
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "output",
+                "name": "output",
+                "type": "*",
+                "links": [
+                  12
+                ]
+              }
+            ],
+            "title": "width",
+            "properties": {
+              "cnr_id": "comfyui-easy-use",
+              "ver": "76b5896f089d5b4f7619559cf5f7fc0560e3dc40",
+              "Node name for S&R": "easy showAnything"
+            },
+            "widgets_values": [
+              "768"
+            ]
+          },
+          {
+            "id": 4,
+            "type": "easy showAnything",
+            "pos": [
+              1981.7242493689848,
+              900.2414512912787
+            ],
+            "size": [
+              210,
+              88
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 2,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "anything",
+                "name": "anything",
+                "shape": 7,
+                "type": "*",
+                "link": 5
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "output",
+                "name": "output",
+                "type": "*",
+                "links": [
+                  13
+                ]
+              }
+            ],
+            "title": "height",
+            "properties": {
+              "cnr_id": "comfyui-easy-use",
+              "ver": "76b5896f089d5b4f7619559cf5f7fc0560e3dc40",
+              "Node name for S&R": "easy showAnything"
+            },
+            "widgets_values": [
+              "1024"
+            ]
+          },
+          {
+            "id": 7,
+            "type": "easy showAnything",
+            "pos": [
+              1984.6332336002515,
+              1031.7364570296
+            ],
+            "size": [
+              210,
+              88
+            ],
+            "flags": {},
+            "order": 5,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "anything",
+                "name": "anything",
+                "shape": 7,
+                "type": "*",
+                "link": 6
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "output",
+                "name": "output",
+                "type": "*",
+                "links": [
+                  7
+                ]
+              }
+            ],
+            "title": "filename",
+            "properties": {
+              "cnr_id": "comfyui-easy-use",
+              "ver": "76b5896f089d5b4f7619559cf5f7fc0560e3dc40",
+              "Node name for S&R": "easy showAnything"
+            },
+            "widgets_values": [
+              "chapter_01_cover"
+            ]
+          },
+          {
+            "id": 3,
+            "type": "easy showAnything",
+            "pos": [
+              2317.9746044313697,
+              1031.5333753400466
+            ],
+            "size": [
+              273.6985431610424,
+              88
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "anything",
+                "name": "anything",
+                "shape": 7,
+                "type": "*",
+                "link": 2
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "output",
+                "name": "output",
+                "type": "*",
+                "links": [
+                  14
+                ]
+              }
+            ],
+            "title": "save path",
+            "properties": {
+              "cnr_id": "comfyui-easy-use",
+              "ver": "76b5896f089d5b4f7619559cf5f7fc0560e3dc40",
+              "Node name for S&R": "easy showAnything"
+            },
+            "widgets_values": [
+              "BATCH\\CHANGE-ME\\images\\chapter_01_cover"
+            ]
+          },
+          {
+            "id": 2,
+            "type": "ProjectFilePathNode",
+            "pos": [
+              2316.146216463365,
+              795.2469562121777
+            ],
+            "size": [
+              277.3677734375,
+              154
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "project_name",
+                "name": "project_name",
+                "type": "STRING",
+                "widget": {
+                  "name": "project_name"
+                },
+                "link": 10
+              },
+              {
+                "localized_name": "filename",
+                "name": "filename",
+                "type": "STRING",
+                "widget": {
+                  "name": "filename"
+                },
+                "link": 7
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "STRING",
+                "name": "STRING",
+                "type": "STRING",
+                "links": [
+                  2
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "djz-nodes",
+              "ver": "f6ca9376132600e6245d3d9d2f1e5d0ffa448d99",
+              "Node name for S&R": "ProjectFilePathNode"
+            },
+            "widgets_values": [
+              "BATCH",
+              "CHANGE-ME",
+              "images",
+              "image",
+              "auto"
+            ]
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 7,
+            "origin_id": 7,
+            "origin_slot": 0,
+            "target_id": 2,
+            "target_slot": 1,
+            "type": "STRING"
+          },
+          {
+            "id": 2,
+            "origin_id": 2,
+            "origin_slot": 0,
+            "target_id": 3,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 4,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 5,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 5,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 4,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 3,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 6,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 6,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 7,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 10,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 2,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 11,
+            "origin_id": 6,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "*"
+          },
+          {
+            "id": 12,
+            "origin_id": 5,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "*"
+          },
+          {
+            "id": 13,
+            "origin_id": 4,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 2,
+            "type": "*"
+          },
+          {
+            "id": 14,
+            "origin_id": 3,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 3,
+            "type": "*"
+          }
+        ],
+        "extra": {
+          "workflowRendererVersion": "LG"
+        }
+      }
+    ]
+  },
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.7627768444385521,
+      "offset": [
+        -1314.598490308443,
+        -193.83272869830776
+      ]
+    },
+    "workflowRendererVersion": "LG",
+    "frontendVersion": "1.35.9",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}
