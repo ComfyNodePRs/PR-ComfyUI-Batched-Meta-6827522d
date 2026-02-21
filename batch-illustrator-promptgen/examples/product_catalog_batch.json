@@ -1,0 +1,38 @@
+[
+    {
+        "filename": "01_leather_bag_front",
+        "prompt": "handcrafted brown leather messenger bag, front view centered on clean white background, soft studio lighting with gentle shadows, product photography, sharp focus, high resolution, professional commercial quality",
+        "width": 1024,
+        "height": 1024
+    },
+    {
+        "filename": "02_leather_bag_angled",
+        "prompt": "handcrafted brown leather messenger bag, three-quarter angled view showing depth and stitching detail, clean white background, soft studio lighting highlighting leather texture, product photography, sharp focus, high resolution",
+        "width": 1024,
+        "height": 1024
+    },
+    {
+        "filename": "03_leather_bag_open",
+        "prompt": "handcrafted brown leather messenger bag opened to show interior compartments, overhead view, clean white background, even studio lighting revealing interior fabric lining, product photography, sharp focus, high resolution",
+        "width": 1024,
+        "height": 1024
+    },
+    {
+        "filename": "04_leather_bag_detail",
+        "prompt": "close-up detail of handcrafted brown leather messenger bag buckle and stitching, macro view showing craftsmanship, clean white background, focused studio lighting on metal hardware, product photography, sharp focus, high resolution",
+        "width": 1024,
+        "height": 1024
+    },
+    {
+        "filename": "05_leather_bag_lifestyle",
+        "prompt": "handcrafted brown leather messenger bag worn casually over the shoulder of a person walking through a sunlit city street, lifestyle product photography, natural golden hour lighting, shallow depth of field, professional quality",
+        "width": 1024,
+        "height": 768
+    },
+    {
+        "filename": "06_leather_bag_flat_lay",
+        "prompt": "handcrafted brown leather messenger bag in a flat lay arrangement with notebook, pen, sunglasses, and coffee cup on a wooden table, overhead view, soft natural window light, lifestyle product photography, warm tones, professional quality",
+        "width": 1024,
+        "height": 1024
+    }
+]

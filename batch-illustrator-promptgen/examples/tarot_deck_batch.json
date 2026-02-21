@@ -1,0 +1,134 @@
+[
+    {
+        "filename": "01_the_fool",
+        "prompt": "The Fool tarot card illustration, a carefree young traveller stepping toward the edge of a cliff with a small dog at their heels, carrying a bindle over one shoulder, white rose in hand, bright open sky behind them, art nouveau style with ornate gold leaf border, rich jewel tones, intricate detail, mystical atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "02_the_magician",
+        "prompt": "The Magician tarot card illustration, a robed figure standing behind a table bearing a cup, pentacle, sword, and wand, one hand pointing to the sky and the other to the earth, infinity symbol above their head, art nouveau style with ornate gold leaf border, rich jewel tones, intricate detail, mystical atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "03_the_high_priestess",
+        "prompt": "The High Priestess tarot card illustration, a serene veiled woman seated between two pillars marked B and J, a crescent moon at her feet, a scroll of sacred knowledge in her lap, art nouveau style with ornate gold leaf border, deep blues and silvers, intricate detail, mystical atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "04_the_empress",
+        "prompt": "The Empress tarot card illustration, a regal woman seated on a lush throne surrounded by abundant wheat fields and flowing water, crown of twelve stars, a heart-shaped shield bearing the symbol of Venus, art nouveau style with ornate gold leaf border, warm earth tones and greens, intricate detail, mystical atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "05_the_emperor",
+        "prompt": "The Emperor tarot card illustration, a powerful bearded ruler seated on a stone throne carved with ram heads, holding an ankh scepter and a golden orb, mountains rising behind, art nouveau style with ornate gold leaf border, deep reds and golds, intricate detail, authoritative atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "06_the_hierophant",
+        "prompt": "The Hierophant tarot card illustration, a robed religious figure seated between two grey pillars, raising a hand in benediction, two acolytes kneeling before them, crossed keys at their feet, art nouveau style with ornate gold leaf border, deep crimson and gold, intricate detail, sacred atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "07_the_lovers",
+        "prompt": "The Lovers tarot card illustration, a man and woman standing beneath a radiant angel with outstretched wings, the tree of knowledge and tree of life flanking them, a volcanic mountain in the distance, art nouveau style with ornate gold leaf border, warm luminous tones, intricate detail, romantic atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "08_the_chariot",
+        "prompt": "The Chariot tarot card illustration, a determined warrior standing in a stone chariot drawn by one black and one white sphinx, a starry canopy overhead, a walled city behind, art nouveau style with ornate gold leaf border, deep blues and silvers, intricate detail, triumphant atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "09_strength",
+        "prompt": "Strength tarot card illustration, a gentle figure calmly closing the jaws of a lion with bare hands, an infinity symbol above their head, a garland of flowers in their hair, rolling green hills behind, art nouveau style with ornate gold leaf border, warm golds and greens, intricate detail, serene atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "10_the_hermit",
+        "prompt": "The Hermit tarot card illustration, a cloaked elder standing alone on a snowy mountain peak, holding a lantern containing a six-pointed star, leaning on a wooden staff, vast empty sky behind, art nouveau style with ornate gold leaf border, cool greys and pale gold, intricate detail, contemplative atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "11_wheel_of_fortune",
+        "prompt": "Wheel of Fortune tarot card illustration, a great golden wheel suspended in clouds, inscribed with alchemical symbols, four winged creatures in the corners reading books, a sphinx atop the wheel, art nouveau style with ornate gold leaf border, royal purples and golds, intricate detail, cosmic atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "12_justice",
+        "prompt": "Justice tarot card illustration, a crowned figure seated on a stone throne between two pillars, holding a raised sword in the right hand and balanced golden scales in the left, a purple veil behind, art nouveau style with ornate gold leaf border, balanced warm and cool tones, intricate detail, solemn atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "13_the_hanged_man",
+        "prompt": "The Hanged Man tarot card illustration, a serene figure suspended upside down from a living wooden T-cross by one ankle, a golden halo around their head, one leg crossed behind the other, calm expression, art nouveau style with ornate gold leaf border, muted earth tones with gold accents, intricate detail, meditative atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "14_death",
+        "prompt": "Death tarot card illustration, a skeleton in black armor riding a white horse through a field, carrying a black banner with a white rose, figures of all stations before the horse, a sunrise on the distant horizon, art nouveau style with ornate gold leaf border, stark contrasts of black and white with gold, intricate detail, transformative atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "15_temperance",
+        "prompt": "Temperance tarot card illustration, a winged angel standing with one foot on land and one in water, pouring liquid between two golden cups in an endless flow, irises growing at the water edge, a path leading to distant mountains, art nouveau style with ornate gold leaf border, soft harmonious pastels and gold, intricate detail, balanced atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "16_the_devil",
+        "prompt": "The Devil tarot card illustration, a great horned figure with bat wings perched on a dark pedestal, an inverted pentagram above, two small chained figures below who could slip free, flickering firelight, art nouveau style with ornate gold leaf border, deep blacks, reds and burnt orange, intricate detail, ominous atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "17_the_tower",
+        "prompt": "The Tower tarot card illustration, a tall stone tower on a rocky peak struck by a bolt of lightning, the crown-shaped roof blasting off, flames erupting from windows, two figures falling through the stormy sky, art nouveau style with ornate gold leaf border, intense oranges and dark greys, intricate detail, catastrophic atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "18_the_star",
+        "prompt": "The Star tarot card illustration, a kneeling nude figure pouring water from two pitchers onto land and into a pool, one great eight-pointed star and seven smaller stars shining in a clear night sky, an ibis perched in a distant tree, art nouveau style with ornate gold leaf border, celestial blues and radiant golds, intricate detail, hopeful atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "19_the_moon",
+        "prompt": "The Moon tarot card illustration, a large luminous moon with a face gazing down between two tall towers, a winding path leading from a pool of water into distant mountains, a crayfish emerging from the pool, a dog and wolf howling on either side, art nouveau style with ornate gold leaf border, deep blues and silvers, intricate detail, dreamlike atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "20_the_sun",
+        "prompt": "The Sun tarot card illustration, a radiant golden sun with a face beaming above a garden wall, a joyful child riding a white horse with arms outstretched, tall sunflowers blooming, art nouveau style with ornate gold leaf border, bright warm yellows and oranges, intricate detail, joyous atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "21_judgement",
+        "prompt": "Judgement tarot card illustration, a great angel blowing a trumpet in the clouds bearing a cross banner, figures rising from stone coffins below with arms raised to the sky, mountains and ocean in the background, art nouveau style with ornate gold leaf border, dramatic light breaking through clouds, intricate detail, transcendent atmosphere",
+        "width": 896,
+        "height": 1152
+    },
+    {
+        "filename": "22_the_world",
+        "prompt": "The World tarot card illustration, a dancing figure wrapped in a flowing purple sash within a great oval laurel wreath, holding a wand in each hand, the four winged creatures of the evangelists in the corners, art nouveau style with ornate gold leaf border, vibrant full spectrum colors with gold, intricate detail, triumphant and complete atmosphere",
+        "width": 896,
+        "height": 1152
+    }
+]

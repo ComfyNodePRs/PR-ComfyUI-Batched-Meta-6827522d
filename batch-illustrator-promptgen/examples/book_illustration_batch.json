@@ -1,0 +1,32 @@
+[
+    {
+        "filename": "01_chapter_cover_forest",
+        "prompt": "a lone traveller in a weathered cloak standing at the edge of a vast misty forest, ancient trees towering overhead, dramatic golden light breaking through the canopy, painterly fantasy illustration style, atmospheric depth, highly detailed, masterpiece",
+        "width": 768,
+        "height": 1024
+    },
+    {
+        "filename": "02_village_at_dusk",
+        "prompt": "a medieval village nestled in a river valley at dusk, warm lantern light spilling from cottage windows onto cobblestone streets, smoke rising from chimneys, painterly fantasy illustration style, cozy twilight atmosphere, highly detailed, masterpiece",
+        "width": 1024,
+        "height": 768
+    },
+    {
+        "filename": "03_dungeon_corridor",
+        "prompt": "an ancient stone dungeon corridor stretching into darkness, flickering torchlight illuminating carved runes on the walls, a mysterious glowing doorway at the far end, painterly fantasy illustration style, eerie and foreboding atmosphere, highly detailed, masterpiece",
+        "width": 768,
+        "height": 1024
+    },
+    {
+        "filename": "04_battle_on_hillside",
+        "prompt": "an epic fantasy battle scene at sunrise, two armies clashing on a grassy hillside, banners and standards flying in the wind, steel glinting in the morning light, painterly fantasy illustration style, dramatic and chaotic energy, highly detailed, masterpiece",
+        "width": 1024,
+        "height": 576
+    },
+    {
+        "filename": "05_throne_room",
+        "prompt": "an ornate throne room with soaring stained glass windows, golden light streaming across a marble floor, an empty gilded throne at the center, painterly fantasy illustration style, grand and melancholic atmosphere, highly detailed, masterpiece",
+        "width": 896,
+        "height": 1152
+    }
+]

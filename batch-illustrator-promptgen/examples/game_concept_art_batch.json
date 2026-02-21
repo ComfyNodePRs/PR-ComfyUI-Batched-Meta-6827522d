@@ -1,0 +1,50 @@
+[
+    {
+        "filename": "01_overworld_map",
+        "prompt": "aerial view of a fantasy game overworld map, diverse biomes including forests, mountains, deserts and coastlines, stylized cartographic illustration, warm parchment color palette, clear region boundaries, digital concept art, highly detailed, professional game art",
+        "width": 1024,
+        "height": 768
+    },
+    {
+        "filename": "02_protagonist_idle",
+        "prompt": "fantasy game protagonist character design, young warrior in practical leather armor with a sheathed sword, neutral standing pose, front-facing view, clean readable silhouette, digital character concept art, semi-realistic style, detailed materials, professional game art",
+        "width": 768,
+        "height": 1024
+    },
+    {
+        "filename": "03_sword_of_dawn",
+        "prompt": "legendary sword weapon design, ornate golden crossguard with sun motif, gleaming steel blade with faint runic engravings, leather-wrapped grip, centered on dark background, digital prop concept art, clean presentation, detailed materials and reflections, professional game art",
+        "width": 768,
+        "height": 1024
+    },
+    {
+        "filename": "04_forest_dungeon_entrance",
+        "prompt": "ancient stone dungeon entrance built into a massive tree trunk in a dark forest, moss-covered archway with carved warning symbols, eerie green bioluminescent light from within, digital environment concept art, atmospheric perspective, mysterious mood, professional game art",
+        "width": 1024,
+        "height": 768
+    },
+    {
+        "filename": "05_boss_arena_lava",
+        "prompt": "volcanic boss arena game environment, circular stone platform surrounded by rivers of molten lava, jagged obsidian pillars, dramatic red and orange lighting from below, heat haze effects, digital environment concept art, epic scale, professional game art",
+        "width": 1152,
+        "height": 896
+    },
+    {
+        "filename": "06_npc_merchant",
+        "prompt": "friendly travelling merchant NPC character design, stout figure in colorful patched clothing carrying an oversized backpack of wares, warm welcoming expression, three-quarter view, digital character concept art, charming stylized proportions, professional game art",
+        "width": 768,
+        "height": 1024
+    },
+    {
+        "filename": "07_enchanted_grove",
+        "prompt": "enchanted grove safe zone environment, ancient trees with soft glowing lanterns hanging from branches, a tranquil pond reflecting starlight, fireflies drifting through the air, digital environment concept art, peaceful and magical atmosphere, professional game art",
+        "width": 1024,
+        "height": 768
+    },
+    {
+        "filename": "08_title_screen",
+        "prompt": "fantasy action RPG title screen background, sweeping mountain vista at golden hour with a silhouetted castle on the highest peak, dramatic cloud formations, rays of light breaking through, digital matte painting, cinematic grandeur, space for title text overlay, professional game art",
+        "width": 1024,
+        "height": 576
+    }
+]

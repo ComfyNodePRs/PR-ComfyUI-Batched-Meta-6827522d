@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DJZ Batch Illustrator Data",
+  "description": "JSON schema for DJZ Batch Illustrator ComfyUI node input files",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["filename", "prompt", "width", "height"],
+    "additionalProperties": false,
+    "properties": {
+      "filename": {
+        "type": "string",
+        "pattern": "^[a-z0-9_]+$",
+        "minLength": 1,
+        "maxLength": 60,
+        "description": "Output filename stem (no extension). snake_case, lowercase, alphanumeric and underscores only."
+      },
+      "prompt": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Image generation prompt. Should be descriptive, comma-separated phrases following SD/SDXL conventions."
+      },
+      "width": {
+        "type": "integer",
+        "minimum": 256,
+        "maximum": 2048,
+        "multipleOf": 8,
+        "description": "Image width in pixels. Must be a multiple of 8."
+      },
+      "height": {
+        "type": "integer",
+        "minimum": 256,
+        "maximum": 2048,
+        "multipleOf": 8,
+        "description": "Image height in pixels. Must be a multiple of 8."
+      }
+    }
+  }
+}
